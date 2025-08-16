@@ -1,0 +1,27 @@
+<header class="site-header">
+  <div class="container" style="display:flex; align-items:center; justify-content:space-between; padding:14px 0;">
+    <div class="logo" style="font-weight:700; letter-spacing:.02em; font-size:20px;">
+      <a href="{{ routes.root_url }}">{{ section.settings.logo_text | default: shop.name }}</a>
+    </div>
+    <nav class="main-nav">
+      {% if section.settings.menu != blank %}
+        <ul style="display:flex; gap:24px; list-style:none; margin:0; padding:0;">
+          {% for link in section.settings.menu.links %}
+            <li><a href="{{ link.url }}" aria-label="{{ link.title }}">{{ link.title }}</a></li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </nav>
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    { "type": "text", "id": "logo_text", "label": "Logo (texte)", "default": "ULTRA" },
+    { "type": "link_list", "id": "menu", "label": "Menu principal" }
+  ],
+  "tag": "section"
+}
+{% endschema %}

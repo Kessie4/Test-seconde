@@ -1,0 +1,20 @@
+<footer class="site-footer">
+  <div class="container" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; padding:24px 0; font-size:14px; color:var(--muted)">
+    <div>&copy; {{ 'now' | date: '%Y' }} {{ shop.name }}</div>
+    <div>
+      <a href="{{ routes.cart_url }}">{{ 'general.cart' | t }}</a>
+      <span style="opacity:.4; margin:0 8px;">/</span>
+      <a href="/policies/privacy-policy">{{ 'general.privacy' | t }}</a>
+      <span style="opacity:.4; margin:0 8px;">/</span>
+      <a href="/policies/refund-policy">{{ 'general.refund' | t }}</a>
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": [],
+  "tag": "section"
+}
+{% endschema %}

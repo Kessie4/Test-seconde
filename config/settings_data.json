@@ -1,0 +1,10 @@
+{
+  "current": "Default",
+  "presets": {
+    "Default": {
+      "theme_settings": {
+        "accent": "#8ab4ff"
+      }
+    }
+  }
+}

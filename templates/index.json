@@ -1,0 +1,34 @@
+{
+  "sections": {
+    "slideshow": {
+      "type": "hero-slideshow",
+      "blocks": {
+        "slide-1": {
+          "type": "slide"
+        },
+        "slide-2": {
+          "type": "slide"
+        }
+      },
+      "block_order": [
+        "slide-1",
+        "slide-2"
+      ],
+      "settings": {
+        "autoplay": true,
+        "interval": 5000
+      }
+    },
+    "rich": {
+      "type": "rich-text",
+      "settings": {
+        "title": "Willkommen",
+        "text": "<p>Erzähle deine Geschichte klar und modern.</p>"
+      }
+    }
+  },
+  "order": [
+    "slideshow",
+    "rich"
+  ]
+}

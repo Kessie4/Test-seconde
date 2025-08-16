@@ -1,0 +1,19 @@
+{
+  "general": {
+    "cart": "Cart",
+    "privacy": "Privacy",
+    "refund": "Refund"
+  },
+  "product": {
+    "add_to_cart": "Add to cart"
+  },
+  "slideshow": {
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "sections": {
+    "slideshow": {
+      "heading": "Design meets function"
+    }
+  }
+}

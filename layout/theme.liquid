@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title }}{% if current_tags %} – {{ current_tags | join: ", " }}{% endif %}{% if current_page != 1 %} – Page {{ current_page }}{% endif %} – {{ shop.name }}</title>
+  {{ 'theme.css' | asset_url | stylesheet_tag }}
+  {{ content_for_header }}
+  <style>
+    /* Basic modern reset and typography */
+    :root {
+      --bg: #0f1115;
+      --fg: #f4f6fa;
+      --muted: #a4adbb;
+      --accent: #8ab4ff;
+      --card: #151923;
+      --border: #23293a;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+    a { color: var(--fg); text-decoration: none; }
+    a:hover { color: var(--accent); }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    header.site-header, footer.site-footer { background: transparent; border-bottom: 1px solid var(--border); }
+    footer.site-footer { border-top: 1px solid var(--border); border-bottom: none; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  {% section 'header' %}
+  <main id="MainContent" role="main">
+    {{ content_for_layout }}
+  </main>
+  {% section 'footer' %}
+  <script src="{{ 'theme.js' | asset_url }}" defer></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "general": {
+    "cart": "Panier",
+    "privacy": "Confidentialité",
+    "refund": "Remboursement"
+  },
+  "product": {
+    "add_to_cart": "Ajouter au panier"
+  },
+  "slideshow": {
+    "previous": "Précédent",
+    "next": "Suivant"
+  },
+  "sections": {
+    "slideshow": {
+      "heading": "Le design rencontre la fonction"
+    }
+  }
+}

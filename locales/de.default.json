@@ -1,0 +1,19 @@
+{
+  "general": {
+    "cart": "Warenkorb",
+    "privacy": "Datenschutz",
+    "refund": "Rückerstattung"
+  },
+  "product": {
+    "add_to_cart": "In den Warenkorb"
+  },
+  "slideshow": {
+    "previous": "Zurück",
+    "next": "Weiter"
+  },
+  "sections": {
+    "slideshow": {
+      "heading": "Design trifft Funktion"
+    }
+  }
+}

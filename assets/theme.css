@@ -1,0 +1,5 @@
+/* Minimal, modern theme styles */
+:root { --radius: 16px; }
+.container { }
+h1,h2,h3 { letter-spacing: .01em; }
+.slideshow .slide { border-radius: var(--radius); overflow:hidden; }
